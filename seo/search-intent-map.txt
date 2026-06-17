@@ -1,0 +1,105 @@
+# Search Intent Map for Lifecare Options
+# Purpose: Align every page and content piece with the user's search intent to increase relevance and conversions
+
+# ===========================
+# INFORMATIONAL INTENT
+# (User wants to learn or understand)
+# ===========================
+Target Keywords / Queries:
+- what is home health care
+- home health vs home care
+- how to qualify for home health care
+- does Medicare cover home health services
+- what does a home health aide do
+- homebound definition Medicare
+
+Content Type: Educational blog posts, FAQ pages, guide pages
+Page Ideas:
+- /what-is-home-health-care
+- /home-health-vs-home-care
+- /does-medicare-cover-home-health
+- /how-to-qualify-for-home-health
+
+Goal: Build authority, earn featured snippets, capture top-of-funnel traffic
+
+# ===========================
+# NAVIGATIONAL INTENT
+# (User is looking for a specific brand or page)
+# ===========================
+Target Keywords / Queries:
+- Lifecare Options
+- Lifecare Options Katy
+- Lifecare Options phone number
+- Lifecare Options address
+- Lifecare Options careers
+- Lifecare Options patient bill of rights
+
+Content Type: Brand pages, contact page, careers page, policy pages
+Page Ideas:
+- / (homepage, strong brand signals)
+- /contact
+- /careers
+- /privacy-policy
+- /patient-bill-of-rights
+
+Goal: Ensure users find the right page quickly; protect brand reputation
+
+# ===========================
+# COMMERCIAL INVESTIGATION
+# (User is comparing providers before deciding)
+# ===========================
+Target Keywords / Queries:
+- best home health agency Katy TX
+- top rated home health care near me
+- Medicare certified home health agencies Katy
+- home health agency reviews Katy TX
+- how to choose a home health agency
+
+Content Type: Comparison pages, service pages, testimonials, case studies
+Page Ideas:
+- /why-choose-lifecare-options
+- /services/skilled-nursing
+- /services/physical-therapy
+- /services/home-health-aide
+- /testimonials
+
+Goal: Win trust, demonstrate differentiation, drive assessment requests
+
+# ===========================
+# TRANSACTIONAL INTENT
+# (User is ready to request services)
+# ===========================
+Target Keywords / Queries:
+- request free home health assessment Katy
+- home health care referral Katy TX
+- schedule in home nursing assessment
+- free home health evaluation
+- contact home health agency Katy
+- refer a patient to home health
+
+Content Type: Landing pages with forms, contact pages, click-to-call CTAs
+Page Ideas:
+- /free-assessment (primary conversion page)
+- /contact
+- /refer-a-patient
+
+Goal: Maximize form submissions, phone calls, and referrals
+
+# ===========================
+# LOCAL INTENT
+# (User wants services in a specific area)
+# ===========================
+Target Keywords / Queries:
+- home health agency near me
+- home health care Katy TX
+- skilled nursing near Katy Medical Center
+- home health aide Cinco Ranch
+- physical therapy at home Seven Meadows
+
+Content Type: Location pages, Google Business Profile content, local schema
+Page Ideas:
+- /locations/katy-tx
+- /locations/cinco-ranch
+- /locations/seven-meadows
+
+Goal: Capture map pack rankings and hyper-local traffic

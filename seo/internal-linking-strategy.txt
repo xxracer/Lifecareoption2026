@@ -1,0 +1,73 @@
+# Internal Linking Strategy for Lifecare Options
+# Purpose: Distribute PageRank, improve crawlability, and guide users to conversion pages
+
+# ===========================
+# GLOBAL NAVIGATION LINKS
+# ===========================
+Home: /
+Services: /services
+The Difference: /why-lifecare-options
+FAQs: /faqs
+Free Assessment: /free-assessment
+
+# ===========================
+# HUB-AND-SPOKE ARCHITECTURE
+# ===========================
+Hub Page: /services
+  -> Spoke 1: /services/skilled-nursing
+  -> Spoke 2: /services/physical-therapy
+  -> Spoke 3: /services/occupational-therapy
+  -> Spoke 4: /services/home-health-aide
+  -> Spoke 5: /services/medicare-home-health
+  -> Conversion: /free-assessment
+
+# ===========================
+# CONTEXTUAL LINKS TO INCLUDE
+# ===========================
+On Homepage (/):
+  - Link "Skilled Nursing" -> /services/skilled-nursing
+  - Link "Physical & Therapy" -> /services/physical-therapy
+  - Link "Home Health Aide Care" -> /services/home-health-aide
+  - Link "Free Assessment" CTA -> /free-assessment
+  - Link "View Our Services" -> /services
+
+On Service Pages:
+  - Link each service to related services (e.g., PT page links to OT and skilled nursing)
+  - Always link to /free-assessment in final CTA
+  - Link to /faqs for coverage questions
+
+On Blog Posts:
+  - Link to relevant service pages
+  - Link to /free-assessment as the primary CTA
+  - Link to /faqs for related questions
+
+# ===========================
+# FOOTER LINKS
+# ===========================
+- Career Opportunities: /careers
+- Privacy Policy: /privacy-policy
+- Patient Bill of Rights: /patient-bill-of-rights
+- Refer a Patient: /refer-a-patient
+- Contact: /contact
+
+# ===========================
+# BREADCRUMB STRUCTURE (recommended)
+# ===========================
+Home > Services > Skilled Nursing
+Home > Blog > What Is Home Health Care
+Home > Locations > Katy, TX
+
+# ===========================
+# ANCHOR TEXT GUIDELINES
+# ===========================
+Use descriptive, keyword-rich anchor text:
+- Good: "skilled nursing care at home in Katy"
+- Good: "request a free home health assessment"
+- Bad: "click here"
+- Bad: "learn more" (unless surrounded by context)
+
+# ===========================
+# ORPHAN PAGE PREVENTION
+# ===========================
+Ensure every page has at least 3-5 internal links pointing to it from relevant pages.
+The /free-assessment page should be linked from every service page and blog post.

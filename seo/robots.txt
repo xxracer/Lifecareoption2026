@@ -1,0 +1,18 @@
+# robots.txt for Lifecare Options
+# Agency: Lifecare Options Home Health Services
+# Location: 123 Medical Center Blvd, Katy, TX 77494
+# Agency ID: TX-HHA-g908821
+
+User-agent: *
+Allow: /
+
+# Sitemap location (update domain before deployment)
+Sitemap: https://lifecareoptions.com/sitemap.xml
+
+# Crawl-delay is optional; remove if not needed
+# Crawl-delay: 10
+
+# Disallow admin or staging paths if applicable
+# Disallow: /admin/
+# Disallow: /staging/
+# Disallow: /api/

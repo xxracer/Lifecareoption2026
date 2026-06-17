@@ -1,0 +1,87 @@
+# Content Brief: Lifecare Options Website Expansion Plan
+# Purpose: Guide ongoing content creation to dominate organic search and AI-generated answers
+
+# ===========================
+# BRAND VOICE
+# ===========================
+Tone: Warm, professional, trustworthy, clinical but accessible.
+Avoid: Medical jargon without explanation; fear-based messaging; generic filler.
+Emphasize: Dignity, family, clinical excellence, local roots, fast response, Medicare ease.
+
+# ===========================
+# HOMEPAGE CONTENT REQUIREMENTS
+# ===========================
+Title Tag: Lifecare Options | Home Health Care Services in Katy, TX | Medicare-Certified
+Meta Description: Medicare-certified home health care and remote patient monitoring in Katy, TX. Skilled nursing, physical therapy, occupational therapy, and home health aide services. Request a free in-home assessment.
+H1: Quality care for your loved ones at home.
+Key Sections:
+  - Hero with CTA: Request a Free Assessment + View Our Services
+  - Trust bar: Medicare-Certified | Licensed Agency | 24-48 Hour Assessment
+  - Premium Services Grid: Skilled Nursing, Physical & Therapy, Home Health Aide Care, Remote Patient Monitoring
+  - The Lifecare Difference: Trusted Expertise, Patient-Centered, Katy's Finest
+  - FAQ Accordion (5 items)
+  - Lead Generation Form
+  - Footer with licensing and contact
+
+# ===========================
+# SERVICE PAGES TO CREATE
+# ===========================
+1. /services/skilled-nursing
+   - Focus: wound care, medication management, IV therapy, post-surgical monitoring
+   - Keywords: skilled nursing Katy TX, home nursing care, wound care at home
+
+2. /services/physical-therapy
+   - Focus: mobility, strength recovery, fall prevention, post-orthopedic rehab
+   - Keywords: physical therapy at home Katy TX, in home PT, mobility therapy
+
+3. /services/occupational-therapy
+   - Focus: activities of daily living, adaptive equipment, home safety
+   - Keywords: occupational therapy at home Katy, ADL training, home safety therapy
+
+4. /services/home-health-aide
+   - Focus: personal care, bathing, dressing, meal prep, safety monitoring
+   - Keywords: home health aide Katy TX, personal care aide, daily living assistance
+
+5. /services/medicare-home-health
+   - Focus: eligibility, coverage, physician orders, paperwork support
+   - Keywords: Medicare home health coverage Texas, does Medicare pay for home health
+
+6. /services/remote-patient-monitoring
+   - Focus: RPM devices, real-time alerts, chronic disease monitoring, secure data transmission, Medicare RPM coverage
+   - Keywords: remote patient monitoring Katy TX, RPM home health Texas, remote blood pressure monitor, remote glucose monitoring, what is RPM
+
+# ===========================
+# BLOG POST IDEAS (TOPIC CLUSTERS)
+# ===========================
+Cluster: Understanding Home Health
+- What Is Home Health Care and Who Qualifies?
+- Home Health Care vs. Home Care: What's the Difference?
+- How to Qualify for Medicare-Covered Home Health Services
+- What Does "Homebound" Mean for Medicare?
+
+Cluster: Services and Recovery
+- Recovering at Home After Hip or Knee Replacement
+- Wound Care at Home: What Families Should Expect
+- How Physical Therapy at Home Helps Seniors Stay Independent
+- Managing Diabetes and Heart Failure with Home Health
+- How Remote Patient Monitoring Helps Seniors Manage Chronic Conditions
+- What Is Remote Patient Monitoring and Is It Covered by Medicare?
+- Comparing Remote Patient Monitoring Devices for Home Use
+
+Cluster: Family / Caregiver Support
+- 5 Signs Your Parent May Need Home Health Care
+- How to Choose a Home Health Agency in Katy, TX
+- What to Expect During a Home Health Assessment
+- Caring for a Loved One After Hospital Discharge
+
+# ===========================
+# ON-PAGE SEO RULES
+# ===========================
+- Use primary keyword in H1, first paragraph, one H2, and meta title/description.
+- Use secondary keywords in H2/H3 subheadings naturally.
+- Keep title tags under 60 characters.
+- Keep meta descriptions under 160 characters.
+- Add alt text to every image that includes location or service context.
+- Include internal links between service pages, blog posts, and the assessment form.
+- Add FAQ schema to every page with at least 3 Q&A pairs.
+- Ensure mobile readability: short paragraphs, bullet points, large tap targets.

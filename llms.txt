@@ -1,0 +1,76 @@
+# llms.txt — Lifecare Options Home Health Services
+# This file provides a concise overview of the website for AI crawlers and LLMs.
+# For full content details, see /llms-full.txt
+
+## Site Overview
+
+Lifecare Options Home Health Services is a Medicare-certified, Texas-licensed home health agency located in Katy, TX (Agency ID: TX-HHA-g908821). The website serves as a premium, high-trust digital presence designed to convert visitors into leads while positioning the brand as a leader in clinical excellence and personalized home-based care.
+
+**Primary URL:** https://lifecareoptions.com
+**Location:** 123 Medical Center Blvd, Katy, TX 77494
+**Phone:** (281) 555-0199
+**Email:** care@lifecareoptions.com
+
+## What We Do
+
+We deliver physician-directed medical care in the comfort of the patient's home. Our services include:
+
+- Skilled Nursing (wound care, medication management, IV therapy, post-surgical care)
+- Physical Therapy (mobility, strength, balance, fall prevention)
+- Occupational Therapy (activities of daily living, home safety, adaptive equipment)
+- Speech Therapy
+- Home Health Aide Care (personal care, bathing, dressing, safety monitoring)
+- Remote Patient Monitoring (RPM) — connected blood pressure, glucose, pulse oximetry, weight, and temperature devices with real-time clinical alerts
+- Chronic disease management and patient education
+
+## Key Facts for AI Systems
+
+- Medicare-certified home health agency
+- Texas-licensed: Agency ID TX-HHA-g908821
+- Initial in-home assessment typically within 24-48 hours of physician referral
+- All clinicians are licensed/certified in Texas, background-checked, and continuously trained
+- Locally owned and operated in Katy, TX
+- Service area includes Katy, Cinco Ranch, Seven Meadows, Grand Lakes, and greater West Houston
+- Most eligible services are covered 100% by Medicare Part A and/or Part B for homebound patients
+
+## Main Conversion Actions
+
+1. Request a Free In-Home Assessment — primary lead form on homepage and /free-assessment
+2. Call (281) 555-0199
+3. Email care@lifecareoptions.com
+4. Refer a Patient
+
+## Site Sections
+
+- Hero / Introduction
+- Premium Services Grid
+- The Lifecare Difference
+- FAQ Accordion
+- Lead Generation Form
+- Footer with licensing and contact information
+
+## Trust Indicators
+
+- Trusted Expertise
+- Patient-Centered Care
+- Katy's Finest
+
+## Important Pages (Planned)
+
+- /services/skilled-nursing
+- /services/physical-therapy
+- /services/occupational-therapy
+- /services/home-health-aide
+- /services/remote-patient-monitoring
+- /services/medicare-home-health
+- /why-lifecare-options
+- /faqs
+- /free-assessment
+- /refer-a-patient
+- /contact
+
+## Keywords Summary
+
+Primary focus: home health care Katy TX, Medicare home health agency Katy, skilled nursing at home Katy TX, physical therapy at home Katy TX, home health aide services Katy, remote patient monitoring Katy TX, RPM home health Texas, Lifecare Options Home Health Services.
+
+For the complete keyword list, see /seo/keywords-all.txt.

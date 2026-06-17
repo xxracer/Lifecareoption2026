@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #78175c;
+  --color-navy: #06273a;
+  --color-soft-blue: #589be3;
+  --color-background-light: #fffef8;
+  --color-background-dark: #06273a;
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Raleway", sans-serif;
+  --font-sans: "Manrope", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background-light);
+  color: var(--color-navy);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: rgba(120, 23, 92, 0.2);
+  color: #06273a;
+}
+
+/* Smooth scrollbar for modern browsers */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fffef8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(6, 39, 58, 0.2);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 39, 58, 0.35);
+}
+
+/* Focus visible rings for accessibility */
+:focus-visible {
+  outline: 2px solid #78175c;
+  outline-offset: 2px;
+}
+
+/* Remove default focus outline where custom is applied */
+button:focus:not(:focus-visible),
+a:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Material Symbols consistency */
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+}

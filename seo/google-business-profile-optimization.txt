@@ -1,0 +1,111 @@
+# Google Business Profile Optimization Guide for Lifecare Options
+# Purpose: Maximize local pack visibility, reviews, and direct conversions
+
+# ===========================
+# BUSINESS NAME
+# ===========================
+Primary: Lifecare Options Home Health Services
+Note: Do not add location or keywords to business name unless legally part of the name.
+
+# ===========================
+# CATEGORIES
+# ===========================
+Primary Category: Home Health Care Service
+Secondary Categories:
+- Physical Therapy Clinic
+- Rehabilitation Center
+- Senior Citizen Center
+- Nursing Agency
+- Medical Clinic
+- Hospice
+- Health Consultant
+
+# ===========================
+# DESCRIPTION (750 CHARACTERS MAX)
+# ===========================
+Lifecare Options Home Health Services is a Medicare-certified, Texas-licensed home health agency serving Katy, TX
+and surrounding communities. We provide skilled nursing, physical therapy, occupational therapy, speech therapy,
+wound care, medication management, IV therapy, and home health aide services in the comfort of your home.
+Our licensed clinicians develop personalized, physician-directed care plans and typically begin assessments within
+24-48 hours of referral. Agency ID: TX-HHA-g908821. Call (281) 555-0199 for a free in-home assessment.
+
+# ===========================
+# SERVICE ATTRIBUTES
+# ===========================
+- Online appointments
+- On-site services
+- Wheelchair accessible entrance
+- Identifies as women-owned or locally owned (if applicable)
+- Free consultation / free assessment
+- Accepts Medicare
+
+# ===========================
+# SERVICES TO LIST IN GBP
+# ===========================
+Skilled Nursing
+Physical Therapy
+Occupational Therapy
+Speech Therapy
+Home Health Aide Care
+Wound Care
+Medication Management
+IV Therapy
+Post-Surgical Care
+Chronic Disease Management
+Fall Prevention
+Patient Education
+
+# ===========================
+# POSTS CALENDAR IDEAS
+# ===========================
+Weekly post themes:
+- Monday: Medicare tip or insurance education
+- Wednesday: Service highlight (skilled nursing, PT, etc.)
+- Friday: Patient success story / testimonial (HIPAA-compliant)
+- Monthly: Community event or health awareness month
+
+# ===========================
+# PHOTO UPLOAD STRATEGY
+# ===========================
+Upload weekly:
+- Exterior / interior office photos
+- Team photos with friendly, professional staff
+- Branded vehicle
+- Medical equipment used in home care
+- Before/after of organized care kits (no patient faces)
+- Community event participation
+
+# ===========================
+# REVIEW GENERATION STRATEGY
+# ===========================
+Target: Generate 8-12 new Google reviews per month.
+Methods:
+- Send review request via text/email 3-5 days after care starts
+- Provide a simple direct review link
+- Train staff to ask satisfied families in person
+- Respond to every review within 24-48 hours, personalized
+
+# ===========================
+# Q&A SECTION POPULATION
+# ===========================
+Pre-populate with these questions and answers:
+Q: Do you accept Medicare?
+A: Yes, we are Medicare-certified. Most eligible home health services are covered 100%.
+
+Q: What areas do you serve?
+A: We serve Katy, TX and surrounding areas including Cinco Ranch, Seven Meadows, Grand Lakes, and West Houston.
+
+Q: How do I start services?
+A: Ask your physician for a referral, or call us at (281) 555-0199 to request a free assessment.
+
+Q: Are your nurses licensed?
+A: Yes, all nurses, therapists, and aides are licensed or certified in Texas and background-checked.
+
+# ===========================
+# ADDITIONAL GBP TIPS
+# ===========================
+- Keep hours accurate; update for holidays.
+- Use the appointment/booking link pointing to /free-assessment.
+- Add products/services with prices listed as "Free assessment" or "Medicare-covered."
+- Upload a virtual tour if possible.
+- Ensure NAP (Name, Address, Phone) matches exactly across website, GBP, and all citations.

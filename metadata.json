@@ -1,0 +1,48 @@
+{
+  "name": "Lifecare Options Home Health Services - Katy, TX",
+  "short_name": "Lifecare Options",
+  "description": "Medicare-certified home health care agency in Katy, TX offering skilled nursing, physical therapy, occupational therapy, home health aide services, and remote patient monitoring (RPM). Request a free in-home assessment.",
+  "url": "https://lifecareoptions.com",
+  "logo": "https://lifecareoptions.com/logo.png",
+  "industry": "Healthcare / Home Health Care",
+  "location": {
+    "address": "123 Medical Center Blvd",
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77494",
+    "country": "US",
+    "coordinates": {
+      "lat": 29.7858,
+      "lng": -95.8245
+    }
+  },
+  "contact": {
+    "phone": "+1-281-555-0199",
+    "email": "care@lifecareoptions.com"
+  },
+  "credentials": {
+    "agency_id": "TX-HHA-g908821",
+    "medicare_certified": true,
+    "state_licensed": true
+  },
+  "services": [
+    "Skilled Nursing",
+    "Physical Therapy",
+    "Occupational Therapy",
+    "Home Health Aide Care",
+    "Remote Patient Monitoring",
+    "Remote Physiologic Monitoring",
+    "Medication Management",
+    "Wound Care",
+    "Post-Surgical Care",
+    "Chronic Disease Management"
+  ],
+  "service_area": [
+    "Katy, TX",
+    "Houston, TX",
+    "Cinco Ranch, TX",
+    "Seven Meadows, TX",
+    "Grand Lakes, TX"
+  ],
+  "requestFramePermissions": []
+}

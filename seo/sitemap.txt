@@ -1,0 +1,28 @@
+# Recommended Sitemap for Lifecare Options
+# Purpose: Information architecture optimized for SEO, UX, and AI crawlability
+
+https://lifecareoptions.com/
+https://lifecareoptions.com/about
+https://lifecareoptions.com/services
+https://lifecareoptions.com/services/skilled-nursing
+https://lifecareoptions.com/services/physical-therapy
+https://lifecareoptions.com/services/occupational-therapy
+https://lifecareoptions.com/services/home-health-aide
+https://lifecareoptions.com/services/remote-patient-monitoring
+https://lifecareoptions.com/services/medicare-home-health
+https://lifecareoptions.com/why-lifecare-options
+https://lifecareoptions.com/faqs
+https://lifecareoptions.com/free-assessment
+https://lifecareoptions.com/refer-a-patient
+https://lifecareoptions.com/locations/katy-tx
+https://lifecareoptions.com/locations/cinco-ranch
+https://lifecareoptions.com/locations/seven-meadows
+https://lifecareoptions.com/blog
+https://lifecareoptions.com/blog/what-is-home-health-care
+https://lifecareoptions.com/blog/home-health-vs-home-care
+https://lifecareoptions.com/blog/medicare-home-health-coverage
+https://lifecareoptions.com/blog/how-to-choose-home-health-agency
+https://lifecareoptions.com/careers
+https://lifecareoptions.com/privacy-policy
+https://lifecareoptions.com/patient-bill-of-rights
+https://lifecareoptions.com/contact
