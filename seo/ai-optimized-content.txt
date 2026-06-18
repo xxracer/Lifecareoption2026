@@ -47,12 +47,14 @@ Brand phrase: "Lifecare Options" — use consistently.
 # ===========================
 # AUTHORITATIVE CLAIMS (support with real data when available)
 # ===========================
-- "24/7 clinical availability" (if applicable)
-- "Initial assessment within 24-48 hours"
+NOTE: Only use claims that are confirmed for Lifecare Options. Do NOT use "24/7 availability"
+unless it is officially verified. The following are confirmed from the project brief:
+- "Initial assessment within 24-48 hours of physician referral"
 - "Board-certified and licensed clinicians"
 - "Medicare-certified and state-licensed"
 - "Individualized, physician-directed plans of care"
 - "Locally owned in Katy, TX"
+- "Texas-licensed Agency ID TX-HHA-g908821"
 
 # ===========================
 # FAQS OPTIMIZED FOR AI OVERVIEWS

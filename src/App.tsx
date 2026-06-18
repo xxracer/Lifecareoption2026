@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     question: "Where can I find reviews of remote patient monitoring platforms for seniors?",
-    answer: "We encourage families to ask us for references and to review our Google Business Profile for feedback from Katy-area families. Our RPM program is designed specifically for seniors, with easy-to-use devices, 24/7 clinical support, and personalized onboarding so patients feel confident from day one."
+    answer: "We encourage families to ask us for references and to review our Google Business Profile for feedback from Katy-area families. Our RPM program is designed specifically for seniors, with easy-to-use devices, ongoing clinical support, and personalized onboarding so patients feel confident from day one."
   },
   {
     question: "What are the common conditions managed through home monitoring systems?",
@@ -71,7 +71,7 @@ const services = [
   {
     icon: "monitor_heart",
     title: "Remote Patient Monitoring",
-    description: "FDA-cleared connected devices that track vital signs in real time blood pressure, glucose, pulse oximetry, weight, and temperature with alerts sent to our clinical team 24/7.",
+    description: "FDA-cleared connected devices that track vital signs in real time blood pressure, glucose, pulse oximetry, weight, and temperature with automatic alerts sent to our clinical team for timely review.",
     features: ["Vital Signs Tracking", "Real-Time Alerts", "Physician Reporting"]
   }
 ];
@@ -294,7 +294,7 @@ function Hero() {
                   </div>
                 ))}
               </div>
-              <p>Licensed clinicians available 24/7</p>
+              <p>Initial assessment within 24–48 hours</p>
             </div>
           </motion.div>
 

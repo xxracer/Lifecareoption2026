@@ -90,7 +90,7 @@ Counties: Fort Bend County, Harris County, Waller County
 - Comprehensive background checks and credential verification
 - Ongoing clinical training and competency assessments
 - Individualized, physician-directed plans of care
-- 24/7 clinical availability for urgent concerns
+- Initial in-home assessment typically within 24-48 hours of referral
 - HIPAA-compliant and infection-control protocols
 
 ## 7. Patient and Family Promise
