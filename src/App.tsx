@@ -64,15 +64,21 @@ const services = [
   },
   {
     icon: "volunteer_activism",
-    title: "Home Health Aide Care",
-    description: "Personalized assistance with daily living activities, ensuring safety, comfort, and dignity for patients needing extra support at home.",
+    title: "Provider Attendant Services (PAS)",
+    description: "Personalized attendant support provided through the Texas Provider Attendant Services program, helping eligible patients with daily living activities while ensuring safety, comfort, and dignity at home.",
     features: ["Daily Living Assistance", "Personal Care", "Safety Monitoring"]
   },
   {
     icon: "monitor_heart",
     title: "Remote Patient Monitoring",
-    description: "FDA-cleared connected devices that track vital signs in real time blood pressure, glucose, pulse oximetry, weight, and temperature with automatic alerts sent to our clinical team for timely review.",
-    features: ["Vital Signs Tracking", "Real-Time Alerts", "Physician Reporting"]
+    description: "LifeCare Options offers remote patient monitoring in Katy and the greater Houston area to help track important health readings from home, including blood pressure, blood glucose, oxygen levels and pulse. Connected monitoring devices allow our clinical team to review patient data, identify changes, and coordinate care with the patient's physician when needed.",
+    features: ["Vital signs tracking", "Clinical team review", "Physician care coordination"]
+  },
+  {
+    icon: "spa",
+    title: "Hospice Care",
+    description: "LifeCare Options provides compassionate hospice care in Katy and the greater Houston area for patients with life-limiting illnesses who need comfort-focused support at home. Our hospice team works with patients, families, caregivers, and physicians to help manage symptoms, support dignity, and provide guidance during a difficult stage of care.",
+    features: ["Comfort-focused care", "Pain and symptom support", "Family and caregiver guidance"]
   }
 ];
 
@@ -118,7 +124,7 @@ const schemaMarkup = {
         "@type": "ImageObject",
         "url": "https://lifecareoptions.com/logo.png"
       },
-      "description": "Premium home health care services in Katy, TX. Medicare-certified skilled nursing, physical therapy, occupational therapy, home health aide care, and remote patient monitoring (RPM) delivered with clinical excellence and compassion.",
+      "description": "Medicare Certified Home Health Agency, Provider Services, and Hospice serving Katy and the greater Houston area. Skilled nursing, physical therapy, occupational therapy, provider attendant services, remote patient monitoring, and hospice care delivered with clinical excellence and compassion. Hablamos Español.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Medical Center Blvd",
@@ -143,7 +149,9 @@ const schemaMarkup = {
         "Skilled Nursing",
         "Physical Therapy",
         "Occupational Therapy",
-        "Home Health Aide",
+        "Provider Attendant Services",
+        "Hospice Care",
+        "Provider Services",
         "Remote Patient Monitoring",
         "Medicare Home Health",
         "Post-Surgical Care",
@@ -151,18 +159,19 @@ const schemaMarkup = {
         "Chronic Disease Management"
       ],
       "hasCredential": "TX-HHA-g908821",
-      "medicalSpecialty": ["Home Health Care", "Skilled Nursing Facility", "Physical Therapy", "Remote Patient Monitoring"]
+      "medicalSpecialty": ["Home Health Care", "Skilled Nursing Facility", "Physical Therapy", "Hospice Care", "Remote Patient Monitoring"],
+      "availableLanguage": ["English", "Spanish"]
     },
     {
       "@type": "Service",
-      "name": "Home Health Care Services in Katy, TX",
+      "name": "Home Health, Hospice, and Provider Services in Katy, TX",
       "provider": {"@id": "https://lifecareoptions.com/#organization"},
       "areaServed": {
         "@type": "City",
         "name": "Katy, Texas"
       },
-      "serviceType": ["Skilled Nursing", "Physical Therapy", "Occupational Therapy", "Home Health Aide", "Remote Patient Monitoring"],
-      "description": "Comprehensive, Medicare-covered home health care services provided by licensed clinicians in the patient's residence."
+      "serviceType": ["Skilled Nursing", "Physical Therapy", "Occupational Therapy", "Provider Attendant Services", "Remote Patient Monitoring", "Hospice Care", "Provider Services"],
+      "description": "Comprehensive, Medicare-covered home health, hospice, and provider services provided by licensed clinicians in the patient's residence throughout Katy and the greater Houston area."
     }
   ]
 };
@@ -212,15 +221,28 @@ function Header() {
 
         <div className="hidden lg:flex flex-1 justify-end gap-10 items-center">
           <nav className="flex gap-8">
-            {['Services', 'The Difference', 'FAQs'].map((item) => (
-              <a key={item} href={`#${item.toLowerCase().replace(/\s+/g, '-')}`} className="text-navy text-sm font-semibold hover:text-primary transition-colors relative group">
+            {['Services', 'The Difference', 'FAQs', 'Jobs'].map((item) => (
+              <a
+                key={item}
+                href={item === 'Jobs' ? '/jobs' : `#${item.toLowerCase().replace(/\s+/g, '-')}`}
+                className="text-navy text-sm font-semibold hover:text-primary transition-colors relative group"
+              >
                 {item}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
               </a>
             ))}
+            <a
+              href="https://central.referralflow.health/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-navy text-sm font-semibold hover:text-primary transition-colors relative group"
+            >
+              Referrals
+              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full" />
+            </a>
           </nav>
-          <a href="#contact" className="bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/20 transition-all">
-            Free Assessment
+          <a href="https://central.referralflow.health/" target="_blank" rel="noopener noreferrer" className="bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/20 transition-all">
+            Refer to Us
           </a>
         </div>
 
@@ -233,10 +255,18 @@ function Header() {
         {mobileOpen && (
           <motion.div initial={{opacity: 0, height: 0}} animate={{opacity: 1, height: 'auto'}} exit={{opacity: 0, height: 0}} className="lg:hidden bg-background-light border-b border-navy/10 overflow-hidden">
             <nav className="flex flex-col px-6 py-4 gap-4">
-              {['Services', 'The Difference', 'FAQs'].map((item) => (
-                <a key={item} href={`#${item.toLowerCase().replace(/\s+/g, '-')}`} onClick={() => setMobileOpen(false)} className="text-navy font-semibold hover:text-primary transition-colors">{item}</a>
+              {['Services', 'The Difference', 'FAQs', 'Jobs'].map((item) => (
+                <a
+                  key={item}
+                  href={item === 'Jobs' ? '/jobs' : `#${item.toLowerCase().replace(/\s+/g, '-')}`}
+                  onClick={() => setMobileOpen(false)}
+                  className="text-navy font-semibold hover:text-primary transition-colors"
+                >
+                  {item}
+                </a>
               ))}
-              <a href="#contact" onClick={() => setMobileOpen(false)} className="bg-primary text-white px-6 py-3 rounded-full font-bold text-sm text-center mt-2">Free Assessment</a>
+              <a href="https://central.referralflow.health/" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)} className="text-navy font-semibold hover:text-primary transition-colors">Referrals</a>
+              <a href="https://central.referralflow.health/" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)} className="bg-primary text-white px-6 py-3 rounded-full font-bold text-sm text-center mt-2">Refer to Us</a>
             </nav>
           </motion.div>
         )}
@@ -262,7 +292,7 @@ function Hero() {
           >
             <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full w-fit">
               <span className="material-symbols-outlined text-sm">verified</span>
-              <span className="text-sm font-bold uppercase tracking-wider">Medicare-Certified Agency</span>
+              <span className="text-sm font-bold uppercase tracking-wider">Medicare Certified Home Health Agency</span>
             </div>
 
             <div className="flex flex-col gap-6">
@@ -272,13 +302,17 @@ function Hero() {
                 at home.
               </h1>
               <p className="text-navy/70 text-lg lg:text-xl font-body leading-relaxed max-w-xl">
-                Medically supervised nursing, therapy, aide care, and remote patient monitoring (RPM) in Katy, TX. Compassionate, personalized home health services that help patients maintain independence and dignity.
+                LifeCare Options serves patients and families throughout Katy and the greater Houston area with skilled home health, hospice care, provider services, therapy, and remote patient monitoring. We help families navigate care at home with compassion, respect, and support tailored to each patient's needs.
+              </p>
+              <p className="inline-flex items-center gap-2 text-primary font-bold text-sm uppercase tracking-wider w-fit">
+                <span className="material-symbols-outlined text-base">translate</span>
+                Hablamos Español
               </p>
             </div>
 
             <div className="flex flex-wrap gap-4">
-              <a href="#contact" className="group bg-primary text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
-                Request a Free Assessment
+              <a href="https://central.referralflow.health/" target="_blank" rel="noopener noreferrer" className="group bg-primary text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
+                Refer to Us
                 <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
               </a>
               <a href="#services" className="border-2 border-navy/20 text-navy px-8 py-4 rounded-full font-bold text-lg hover:border-primary hover:text-primary hover:bg-primary/5 transition-all">
@@ -347,11 +381,11 @@ function Services() {
           className="text-center mb-16 lg:mb-20 max-w-3xl mx-auto"
         >
           <span className="text-primary font-bold text-sm uppercase tracking-[0.2em] mb-4 block">Comprehensive Care</span>
-          <h2 className="text-navy text-4xl lg:text-6xl font-display font-light mb-6">Our Premium Services</h2>
-          <p className="text-navy/70 text-lg font-body">Clinical excellence delivered where patients feel safest: in the comfort of their own homes.</p>
+          <h2 className="text-navy text-4xl lg:text-6xl font-display font-light mb-6">Care for Patients and Families at Home</h2>
+          <p className="text-navy/70 text-lg font-body">LifeCare Options provides skilled home health, hospice care, provider services, therapy, aide support, and remote patient monitoring throughout Katy and the greater Houston area. Our services are designed to support patients where they often feel most comfortable, at home.</p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {services.map((service, index) => (
             <motion.div
               key={service.title}
@@ -496,6 +530,29 @@ function FAQ() {
   );
 }
 
+function ServingArea() {
+  return (
+    <section id="service-area" className="py-24 lg:py-32 bg-background-light relative overflow-hidden">
+      <div className="absolute -bottom-32 -left-32 w-96 h-96 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="max-w-5xl mx-auto px-6 lg:px-8 relative">
+        <motion.div
+          initial={{opacity: 0, y: 30}}
+          whileInView={{opacity: 1, y: 0}}
+          viewport={{once: true}}
+          transition={{duration: 0.6}}
+          className="text-center max-w-3xl mx-auto"
+        >
+          <span className="text-primary font-bold text-sm uppercase tracking-[0.2em] mb-4 block">Our Community</span>
+          <h2 className="text-navy text-4xl lg:text-6xl font-display font-light mb-6">Serving Katy and the Greater Houston Area</h2>
+          <p className="text-navy/70 text-lg font-body leading-relaxed">
+            LifeCare Options is locally owned and operated in Katy, Texas, proudly serving patients and families throughout Katy and the greater Houston area. As a community-based care provider, we are committed to delivering compassionate, responsive support with a strong understanding of the neighborhoods and families we serve.
+          </p>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+
 function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
 
@@ -520,8 +577,8 @@ function ContactForm() {
             className="lg:w-2/5 p-10 lg:p-14 text-white flex flex-col justify-center"
           >
             <span className="text-primary font-bold text-sm uppercase tracking-[0.2em] mb-4 block">Get Started</span>
-            <h2 className="text-4xl lg:text-5xl font-display font-light mb-6">Let's Start Your Care Journey</h2>
-            <p className="text-white/70 mb-10 font-body leading-relaxed">Contact us today for a confidential, no-obligation assessment. We are here to help you navigate the best care options for your family.</p>
+            <h2 className="text-4xl lg:text-5xl font-display font-light mb-6">Contact LifeCare Options</h2>
+            <p className="text-white/70 mb-10 font-body leading-relaxed">Contact LifeCare Options today to learn more about our home health, hospice, provider services, and remote patient monitoring options in Katy and the greater Houston area. Our team is here to answer questions, discuss available services, and help connect you with the right care.</p>
             <div className="space-y-5">
               <a href="tel:+12815550199" className="flex items-center gap-4 group">
                 <div className="bg-white/10 p-2 rounded-full group-hover:bg-primary transition-colors">
@@ -535,6 +592,12 @@ function ContactForm() {
                 </div>
                 <span className="text-lg">care@lifecareoptions.com</span>
               </a>
+              <div className="flex items-center gap-4 text-white">
+                <div className="bg-white/10 p-2 rounded-full">
+                  <span className="material-symbols-outlined text-primary">translate</span>
+                </div>
+                <span className="text-lg font-semibold">Hablamos Español</span>
+              </div>
             </div>
           </motion.div>
 
@@ -574,8 +637,10 @@ function ContactForm() {
                     <option value="skilled-nursing" className="text-navy">Skilled Nursing</option>
                     <option value="physical-therapy" className="text-navy">Physical Therapy</option>
                     <option value="occupational-therapy" className="text-navy">Occupational Therapy</option>
-                    <option value="home-health-aide" className="text-navy">Home Health Aide</option>
+                    <option value="home-health-aide" className="text-navy">Provider Attendant Services (PAS)</option>
                     <option value="remote-patient-monitoring" className="text-navy">Remote Patient Monitoring (RPM)</option>
+                    <option value="hospice-care" className="text-navy">Hospice Care</option>
+                    <option value="provider-services" className="text-navy">Provider Services</option>
                     <option value="general-inquiry" className="text-navy">General Inquiry</option>
                   </select>
                 </div>
@@ -622,10 +687,10 @@ function Footer() {
           <div>
             <h4 className="text-white font-bold mb-6 font-sans uppercase text-sm tracking-widest">Connect</h4>
             <ul className="space-y-3 font-body">
-              <li><a className="hover:text-primary transition-colors" href="#">Career Opportunities</a></li>
+              <li><a className="hover:text-primary transition-colors" href="/jobs">Jobs</a></li>
+              <li><a className="hover:text-primary transition-colors" href="https://central.referralflow.health/" target="_blank" rel="noopener noreferrer">Refer a Patient</a></li>
               <li><a className="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
               <li><a className="hover:text-primary transition-colors" href="#">Patient Bill of Rights</a></li>
-              <li><button className="text-primary font-bold mt-4 hover:underline flex items-center gap-1">Refer a Patient <span className="material-symbols-outlined text-sm">arrow_forward</span></button></li>
             </ul>
           </div>
         </div>
@@ -661,6 +726,7 @@ export default function App() {
         <Services />
         <Difference />
         <FAQ />
+        <ServingArea />
         <ContactForm />
       </main>
 

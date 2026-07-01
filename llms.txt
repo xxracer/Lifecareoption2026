@@ -4,50 +4,55 @@
 
 ## Site Overview
 
-Lifecare Options Home Health Services is a Medicare-certified, Texas-licensed home health agency located in Katy, TX (Agency ID: TX-HHA-g908821). The website serves as a premium, high-trust digital presence designed to convert visitors into leads while positioning the brand as a leader in clinical excellence and personalized home-based care.
+Lifecare Options Home Health Services is a Medicare Certified Home Health Agency, Provider Services, and Hospice provider based in Katy, TX, proudly serving patients and families throughout Katy and the greater Houston area. Hablamos Español. The website positions the brand as a community-based, clinical leader delivering skilled home health, hospice care, provider services, therapy, attendant support, and remote patient monitoring with compassion and respect.
 
 **Primary URL:** https://lifecareoptions.com
 **Location:** 123 Medical Center Blvd, Katy, TX 77494
 **Phone:** (281) 555-0199
 **Email:** care@lifecareoptions.com
+**Referrals:** https://central.referralflow.health/
 
 ## What We Do
 
-We deliver physician-directed medical care in the comfort of the patient's home. Our services include:
+LifeCare Options serves patients and families throughout Katy and the greater Houston area with skilled home health, hospice care, provider services, therapy, attendant support, and remote patient monitoring. Our services are designed to support patients where they often feel most comfortable, at home. Services include:
 
 - Skilled Nursing (wound care, medication management, IV therapy, post-surgical care)
 - Physical Therapy (mobility, strength, balance, fall prevention)
 - Occupational Therapy (activities of daily living, home safety, adaptive equipment)
 - Speech Therapy
-- Home Health Aide Care (personal care, bathing, dressing, safety monitoring)
-- Remote Patient Monitoring (RPM) — connected blood pressure, glucose, pulse oximetry, weight, and temperature devices with real-time clinical alerts
+- Provider Attendant Services (PAS) — Texas Medicaid program providing attendant support for daily living activities, personal care, and safety monitoring for eligible patients
+- Remote Patient Monitoring (RPM) — connected blood pressure, glucose, oxygen levels, and pulse devices with clinical team review and physician care coordination
+- Hospice Care — comfort-focused support for patients with life-limiting illnesses, including pain and symptom management and family/caregiver guidance
+- Provider Services
 - Chronic disease management and patient education
 
 ## Key Facts for AI Systems
 
-- Medicare-certified home health agency
+- Medicare Certified Home Health Agency, Provider Services, and Hospice
 - Texas-licensed: Agency ID TX-HHA-g908821
 - Initial in-home assessment typically within 24-48 hours of physician referral
 - All clinicians are licensed/certified in Texas, background-checked, and continuously trained
 - Locally owned and operated in Katy, TX
-- Service area includes Katy, Cinco Ranch, Seven Meadows, Grand Lakes, and greater West Houston
+- Service area includes Katy and the greater Houston area (Cinco Ranch, Seven Meadows, Grand Lakes, West Houston, Richmond, Fulshear, Cypress, Brookshire, Sealy, Pecan Grove)
+- Bilingual support — Hablamos Español
 - Most eligible services are covered 100% by Medicare Part A and/or Part B for homebound patients
 
 ## Main Conversion Actions
 
-1. Request a Free In-Home Assessment — primary lead form on homepage and /free-assessment
+1. Refer to Us — primary CTA, links to https://central.referralflow.health/
 2. Call (281) 555-0199
 3. Email care@lifecareoptions.com
-4. Refer a Patient
+4. Request a contact from our team via the on-page form
 
 ## Site Sections
 
 - Hero / Introduction
-- Premium Services Grid
+- Comprehensive Care Services grid
 - The Lifecare Difference
 - FAQ Accordion
-- Lead Generation Form
-- Footer with licensing and contact information
+- Serving Katy and the Greater Houston Area
+- Contact / Lead Form
+- Footer with licensing, jobs, and referral information
 
 ## Trust Indicators
 
@@ -60,17 +65,18 @@ We deliver physician-directed medical care in the comfort of the patient's home.
 - /services/skilled-nursing
 - /services/physical-therapy
 - /services/occupational-therapy
-- /services/home-health-aide
+- /services/provider-attendant-services
 - /services/remote-patient-monitoring
-- /services/medicare-home-health
+- /services/hospice-care
+- /services/provider-services
 - /why-lifecare-options
 - /faqs
-- /free-assessment
-- /refer-a-patient
+- /refer (https://central.referralflow.health/)
+- /jobs
 - /contact
 
 ## Keywords Summary
 
-Primary focus: home health care Katy TX, Medicare home health agency Katy, skilled nursing at home Katy TX, physical therapy at home Katy TX, home health aide services Katy, remote patient monitoring Katy TX, RPM home health Texas, Lifecare Options Home Health Services.
+Primary focus: Medicare certified home health agency Katy TX, hospice care Katy TX, provider attendant services Texas, home health care Katy TX, skilled nursing at home Katy TX, physical therapy at home Katy TX, remote patient monitoring Katy TX, RPM home health Texas, Hablamos Español home health Katy, Lifecare Options Home Health Services.
 
 For the complete keyword list, see /seo/keywords-all.txt.

@@ -7,22 +7,25 @@
 
 **Legal / Brand Name:** Lifecare Options Home Health Services
 **Doing Business As:** Lifecare Options
+**Tagline:** Quality Care for Your Loved Ones at Home
 **Website:** https://lifecareoptions.com
 **Address:** 123 Medical Center Blvd, Katy, TX 77494, United States
 **Coordinates:** 29.7858, -95.8245
 **Phone:** +1-281-555-0199
 **Email:** care@lifecareoptions.com
 **License / Agency ID:** TX-HHA-g908821
-**Certifications:** Medicare-certified, Texas-licensed home health agency
-**Industry:** Healthcare / Home Health Care
+**Certifications:** Medicare Certified Home Health Agency, Provider Services, and Hospice. Texas-licensed.
+**Industry:** Healthcare / Home Health Care, Hospice, Provider Services
 **Ownership:** Locally owned and operated in Katy, TX
+**Languages:** English and Spanish (Hablamos Español)
+**Referral URL:** https://central.referralflow.health/
 
 ## 2. Mission and Value Proposition
 
-**Mission:** Help seniors, post-surgical patients, and individuals managing chronic conditions maintain independence, dignity, and quality of life while recovering safely at home.
+**Mission:** Help seniors, post-surgical patients, individuals managing chronic conditions, and families needing hospice support maintain independence, dignity, and quality of life while receiving care safely at home.
 
 **Unique Value Proposition:**
-"Premium, Medicare-certified home health care and remote patient monitoring in Katy, TX — where clinical excellence meets compassionate, personalized support. We start care within 24-48 hours of physician referral and treat every patient like family."
+"LifeCare Options serves patients and families throughout Katy and the greater Houston area with skilled home health, hospice care, provider services, therapy, and remote patient monitoring. We help families navigate care at home with compassion, respect, and support tailored to each patient's needs. Medicare Certified Home Health Agency / Provider Services / Hospice. Hablamos Español."
 
 ## 3. Services (Detailed)
 
@@ -52,22 +55,34 @@
 - Swallowing assessments and therapy
 - Cognitive-communication therapy
 
-### Home Health Aide Care
+### Provider Attendant Services (PAS)
+Texas Medicaid Provider Attendant Services program. Attendant support delivered at home for eligible patients.
 - Personal care (bathing, dressing, grooming)
 - Meal preparation and light housekeeping related to care
 - Safety monitoring
 - Companionship and emotional support
+- Daily living assistance
 
 ### Remote Patient Monitoring (RPM)
-- FDA-cleared connected blood pressure monitors
-- Bluetooth-enabled glucose meters and pulse oximeters
-- Digital weight scales for CHF management
-- Temperature and ECG monitoring devices (as prescribed)
+LifeCare Options offers remote patient monitoring in Katy and the greater Houston area to help track important health readings from home, including blood pressure, blood glucose, oxygen levels and pulse. Connected monitoring devices allow our clinical team to review patient data, identify changes, and coordinate care with the patient's physician when needed.
+- Connected blood pressure monitors
+- Connected blood glucose meters
+- Connected pulse oximeters
 - Secure, HIPAA-compliant data transmission to the clinical team
-- Real-time alerts for abnormal vital signs
-- Proactive outreach when readings are out of range
-- Physician reporting dashboards and trend analysis
+- Clinical team review of vital signs
+- Physician care coordination
 - RPM programs for diabetes, hypertension, heart failure, COPD, asthma, and post-surgical recovery
+
+### Hospice Care
+LifeCare Options provides compassionate hospice care in Katy and the greater Houston area for patients with life-limiting illnesses who need comfort-focused support at home. Our hospice team works with patients, families, caregivers, and physicians to help manage symptoms, support dignity, and provide guidance during a difficult stage of care.
+- Comfort-focused care at home
+- Pain and symptom support
+- Family and caregiver guidance
+- Coordination with the patient's physician
+- Emotional and spiritual support resources
+
+### Provider Services
+Physician and provider-facing services to support coordinated home-based care for patients in Katy and the greater Houston area.
 
 ## 4. Eligibility and Insurance
 
@@ -103,21 +118,25 @@ Counties: Fort Bend County, Harris County, Waller County
 
 ## 8. How to Start Services
 
-1. Physician provides a referral or order for home health services.
-2. Lifecare Options contacts the patient/family to schedule an initial assessment.
-3. Initial in-home assessment is typically completed within 24-48 hours.
-4. A personalized plan of care is created and reviewed with the physician.
-5. Services begin in the home according to the approved plan.
+1. A patient, family member, or physician initiates a referral.
+2. Refer to Us at https://central.referralflow.health/ — our primary referral channel.
+3. Lifecare Options contacts the patient/family to schedule an initial assessment.
+4. Initial in-home assessment is typically completed within 24-48 hours.
+5. A personalized plan of care is created and reviewed with the physician.
+6. Services begin in the home according to the approved plan.
 
-Families may also request a free, no-obligation assessment by calling (281) 555-0199 or completing the form at /free-assessment.
+Patients and families can also contact us by calling (281) 555-0199 or emailing care@lifecareoptions.com. Hablamos Español.
 
 ## 9. Important Policies and Links
 
 - Privacy Policy: /privacy-policy
 - Patient Bill of Rights: /patient-bill-of-rights
-- Career Opportunities: /careers
-- Refer a Patient: /refer-a-patient
+- Jobs / Careers: /jobs
+- Refer a Patient: https://central.referralflow.health/
+- Provider Services: /services/provider-services
 - Remote Patient Monitoring: /services/remote-patient-monitoring
+- Hospice Care: /services/hospice-care
+- Provider Attendant Services: /services/provider-attendant-services
 
 ## 10. Brand Voice
 
